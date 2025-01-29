@@ -15,4 +15,5 @@ Hello thats my wiki
 </html>
 ```
 
-![Picka](https://cdn.pixabay.com/photo/2023/04/11/18/35/pikachu-7917962_640.jpg)
+![Pikachu](https://cdn.pixabay.com/photo/2023/04/11/18/35/pikachu-7917962_640.jpg)
+
