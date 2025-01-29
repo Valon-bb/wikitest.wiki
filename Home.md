@@ -12,4 +12,6 @@ Hello thats my wiki
     <h2>Lizenzfreies Pikachu-Bild:</h2>
     <img src="https://cdn.pixabay.com/photo/2023/04/11/18/35/pikachu-7917962_640.jpg" alt="Pikachu" width="300">
 </body>
-</html>
+</html>```
+
+![Picka](https://cdn.pixabay.com/photo/2023/04/11/18/35/pikachu-7917962_640.jpg)
